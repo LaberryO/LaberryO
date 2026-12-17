@@ -1,35 +1,33 @@
-<h2 align="center">Hello, World! I'm LaberryO. 🖐️</h2>
+# Seungjae Jung · 정승재
 
-<h3>JUNG SEUNGJAE, The Junior Developer</h3>
+**Software & Full-Stack Engineer** focused on building maintainable web backends and interactive game systems.
 
----
-
-&emsp;🕹️ Logic & Fun: Software and Game development are where my passion and code collide.  
-&emsp;🏗️ Hands-on Developer: I believe in learning by doing and building by heart.  
-&emsp;🤔 Constantly debating: "Should this be easier for the user, or cleaner for the developer?"  
-&emsp;⚡ Full-Stack proficient, always aiming for software excellence.  
+- Designing clean architectures that balance developer maintainability with user experience
+- Exploring backend API design (`Spring Boot`, `FastAPI`) and real-time game logic (`Unity / C#`)
 
 ---
 
-<h3>Stacks</h3>
+## Tech Stack
 
----
-- OS: Windows  
-&nbsp;
-- Front-End: React, Vue.js, TypeScript
-- Back-End: JSP, Java(Spring Boot), Python(FastAPI)
-- DB: MySQL, Maria DB, Oracle DB, SQLite
-&nbsp;
-- Software: Python, Java, C++
-- Game Development: Unity Engine(C#), pygame(Python)
----
-
-<h3>Contact Discord: laberryo</h3>
+| Category | Core | Familiar |
+| :--- | :--- | :--- |
+| **Languages** | Python, TypeScript | Java, C#, C++ |
+| **Backend** | FastAPI | Spring Boot |
+| **Frontend** | TypeScript, Bootstrap, HTML/CSS | - |
+| **Database** | MySQL, MariaDB | Oracle, SQLite |
+| **Game** | - | pygame, Unity (C#) |
 
 ---
 
-<h3>Support Language</h3>
+## Featured Projects
 
-- 한국어 (Korean)
-- English
-- 日本語 (Japanese, Still Learning🎓)
+- **[PCForge](https://github.com/LaberryO/PCForge)** - `Spring Boot` based Full-Stack Web Service
+- **[Email Automation](https://github.com/LaberryO/Email-Automation)** - `Python` based Email sending Automation Software
+- **[Bug Knights Shooter Edition](https://github.com/LaberryO/Bug-Knights-SE)** - `pygame` based Shooter Game
+
+---
+
+## Languages & Contact
+
+- **Languages:** Korean (Native), English (Basic), Japanese (Basic)
+- **Contact:** Discord (`laberryo`) · Email (`laberryo0912@gmail.com`)
